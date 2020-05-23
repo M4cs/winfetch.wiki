@@ -10,3 +10,19 @@
 
 ### Official Wiki
 
+
+![](https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/logo.png)
+
+#### I. [Table of Contents](https://github.com/M4cs/winfetch/wiki)
+#### II. [Overview](https://github.com/M4cs/winfetchwiki/Overview)
+  1. [**What is Winfetch?**](https://github.com/M4cs/winfetch/wiki/Overview#what-is-winfetch)
+  2. [**What does it do?**](https://github.com/M4cs/winfetch/wiki/Overview#what-does-it-do)
+#### III. [Getting Started](https://github.com/M4cs/foxify-cli/wiki/Installation)
+  1. [**Pre-Requisites**](https://github.com/M4cs/winfetch/wiki/Installation#pre-requisites)
+  2. [**Installing**](https://github.com/M4cs/winfetch/wiki/Installation#downloading-binaryinstaller)
+#### IV. [Configuration](https://github.com/M4cs/winfetch/wiki/Configuration)
+  1. [**Formatting**](https://github.com/M4cs/winfetch/wiki/Configuration#formatting)
+  2. [**ASCII Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#ascii-settings)
+  3. [**Color Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#color-settings)
+  4. [**Title Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#title-settings)
+  5. [**Example Config**](https://github.com/M4cs/winfetch/wiki/Configuration#title-settings)
