@@ -150,6 +150,7 @@ Each title is customizable and each config setting is self explainatory. For eac
 
 ## Example Configuration:
 
+```json
 {
  "format": [
   "user",
@@ -190,3 +191,4 @@ Each title is customizable and each config setting is self explainatory. For eac
   "uptime": "Uptime"
  }
 }
+```
