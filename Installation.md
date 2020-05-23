@@ -10,6 +10,7 @@
 
 - Go 1.14
 
+<hr>
 
 ### Downloading Binary/Installer
 
@@ -20,6 +21,8 @@ If you download the binary alone in `.zip` format you can unzip and extract it t
 
 **Make sure wherever you install `winfetch` to is inside your $PATH! For more info refer [here](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
 
+<hr>
+
 ### Using `go get`
 
 To install from go simply run:
@@ -27,6 +30,8 @@ To install from go simply run:
 ```
 go get github.com/M4cs/winfetch
 ```
+
+<hr>
 
 ### Building From Source
 
