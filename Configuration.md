@@ -145,3 +145,48 @@ Color to display info in.
 ## Title Settings
 
 Each title is customizable and each config setting is self explainatory. For each key in the config the value will display as such in the program.
+
+<hr>
+
+## Example Configuration:
+
+{
+ "format": [
+  "user",
+  "sep",
+  "uptime",
+  "mem",
+  "cpu",
+  "procs",
+  "cpuCores",
+  "cpuThreads",
+  "disk",
+  "wversion",
+  "gpus",
+  "bios",
+  "baseboard"
+ ],
+ "showAscii": true,
+ "useDefaultColors": false,
+ "useSmallAscii": false,
+ "asciiColor": "Cyan",
+ "useCustomAscii": true,
+ "customAsciiPath": "C:\\Users\\Max\\.winascii",
+ "userColor": "Magenta",
+ "sepColor": "Magenta",
+ "titleColor": "DarkMagenta",
+ "infoColor": "LightGray",
+ "titles": {
+  "memory": "Memory",
+  "cpu": "CPU #",
+  "cpuCores": "CPU Cores",
+  "cpuThreads": "CPU Threads",
+  "gpus": "GPU #",
+  "diskSize": "Disk Size",
+  "windowsVersion": "Windows Ver.",
+  "bios": "BIOS",
+  "baseboard": "Baseboard",
+  "processCount": "Processes",
+  "uptime": "Uptime"
+ }
+}
