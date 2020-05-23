@@ -11,7 +11,6 @@
 ### Official Wiki
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/preview.png" align="center" height="270px">
     <img src="https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/preview1.png" align="center" height="270px">
 </p>
 
