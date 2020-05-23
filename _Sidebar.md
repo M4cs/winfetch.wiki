@@ -13,3 +13,4 @@
   2. [**ASCII Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#ascii-settings)
   3. [**Color Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#color-settings)
   4. [**Title Settings**](https://github.com/M4cs/winfetch/wiki/Configuration#title-settings)
+  5. [**Example Config**](https://github.com/M4cs/winfetch/wiki/Configuration#title-settings)
