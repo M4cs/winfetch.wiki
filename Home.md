@@ -10,8 +10,10 @@
 
 ### Official Wiki
 
-
-![](https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/logo.png)
+<p align="center">
+    <img src="https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/preview.png" align="center" height="270px">
+    <img src="https://raw.githubusercontent.com/M4cs/winfetch/master/gitimages/preview1.png" align="center" height="270px">
+</p>
 
 #### I. [Table of Contents](https://github.com/M4cs/winfetch/wiki)
 #### II. [Overview](https://github.com/M4cs/winfetchwiki/Overview)
