@@ -18,7 +18,7 @@
 #### II. [Overview](https://github.com/M4cs/winfetchwiki/Overview)
   1. [**What is Winfetch?**](https://github.com/M4cs/winfetch/wiki/Overview#what-is-winfetch)
   2. [**What does it do?**](https://github.com/M4cs/winfetch/wiki/Overview#what-does-it-do)
-#### III. [Getting Started](https://github.com/M4cs/foxify-cli/wiki/Installation)
+#### III. [Getting Started](https://github.com/M4cs/winfetch/wiki/Installation)
   1. [**Pre-Requisites**](https://github.com/M4cs/winfetch/wiki/Installation#pre-requisites)
   2. [**Installing**](https://github.com/M4cs/winfetch/wiki/Installation#downloading-binaryinstaller)
 #### IV. [Configuration](https://github.com/M4cs/winfetch/wiki/Configuration)
