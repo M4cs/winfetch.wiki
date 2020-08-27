@@ -10,7 +10,7 @@ This is a detailed page about the configuration for winfetch. It may not be up t
 
 The `format` key allows you to decide which modules are displayed when running `winfetch`. The available modules are:
 
-`"user", "sep", "uptime", "mem", "cpu", "procs", "cpuCores", "cpuThreads", "disk", "wversion", "gpus", "bios", "baseboard"`
+`"user", "sep", "uptime", "mem", "cpu", "procs", "cpuCores", "cpuThreads", "disk", "wversion", "gpus", "bios", "baseboard", "network"`
 
 The format list is position specific and case specific so make sure you have no typos if you come across display issues!
 
@@ -18,7 +18,7 @@ The format list is position specific and case specific so make sure you have no 
 
 ```json
 {
-    "format": ["user", "sep", "uptime", "mem", "cpu", "procs", "wversion", "gpus", "bios", "baseboard"]
+    "format": ["user", "sep", "network", "uptime", "mem", "cpu", "procs", "wversion", "gpus", "bios", "baseboard"]
 }
 ```
 
